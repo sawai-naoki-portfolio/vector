@@ -454,5 +454,7 @@ dotnet run -c Release -- challenge 2000            # ストーリーモードの
 
 ## 📄 ライセンス
 
-All rights reserved.
+All rights reserved. 閲覧のための公開です。著作権は作者（澤井直輝）にあり、無断での複製・改変・再配布・利用は認めていません。詳しくは [LICENSE](LICENSE) を参照してください。
+
 同梱フォント Anton / Oswald / BIZ UDPGothic は SIL Open Font License 1.1（[`Assets/Vector/Fonts`](Assets/Vector/Fonts) のライセンス文書を参照）。
+TextMesh Pro の付属リソース（[`Assets/TextMesh Pro`](Assets/TextMesh%20Pro)）は Unity ほか、それぞれの権利者の条件に従います。
